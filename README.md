@@ -13,6 +13,7 @@
 - Together AI for LLM inference
 - Next.js app router with Tailwind
 - Exa.js for the search API
+- [Firecrawl](https://www.firecrawl.dev/?utm_source=llamatutor&utm_medium=integration) for search (optional)
 - Helicone for observability
 - Plausible for website analytics
 
